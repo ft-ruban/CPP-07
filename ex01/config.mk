@@ -1,4 +1,4 @@
-NAME            := start
+NAME            := iter
 EXEC			:= bin/$(NAME)
 OBJS_DIR        := .objs/
 EXEC_DIR        := bin/
